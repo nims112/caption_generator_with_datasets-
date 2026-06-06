@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Datasets
+dataset/
+data/
+
+# Training outputs
+outputs/
+
+# Model files
+blip-finetuned/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.zip
+
+# Secrets
+kaggle.json
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

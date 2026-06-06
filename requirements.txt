@@ -1,0 +1,8 @@
+https://download.pytorch.org/whl/cpu/torch-2.2.1%2Bcpu-cp311-cp311-win_amd64.whl
+https://download.pytorch.org/whl/cpu/torchvision-0.17.1%2Bcpu-cp311-cp311-win_amd64.whl
+streamlit==1.32.0
+numpy==1.26.4
+pillow==10.2.0
+scikit-learn==1.4.1
+seaborn==0.13.2
+matplotlib==3.8.3
